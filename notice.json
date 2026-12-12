@@ -1,11 +1,11 @@
 {
-  "id": "update-v1.135",
-  "title": "RR310 Connect 1.135 is out",
-  "body": "What's new: Camera. Tap Update to install it.",
+  "id": "update-v1.136",
+  "title": "RR310 Connect 1.136 is out",
+  "body": "What's new: Bikes. Tap Update to install it.",
   "action": "update",
   "appIds": [
     "app.rr310connect"
   ],
   "minVersion": 47,
-  "maxVersion": 134
+  "maxVersion": 135
 }
