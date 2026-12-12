@@ -1,11 +1,11 @@
 {
-  "id": "update-v1.137",
-  "title": "RR310 Connect 1.137 is out",
-  "body": "What's new: Bikes, Navigation, Apache RTR 200 4V (from the first ride), Ride data, Privacy. Tap Update to install it.",
+  "id": "update-v1.138",
+  "title": "RR310 Connect 1.138 is out",
+  "body": "What's new: Navigation, Apache RTR 200 4V. Tap Update to install it.",
   "action": "update",
   "appIds": [
     "app.rr310connect"
   ],
   "minVersion": 47,
-  "maxVersion": 136
+  "maxVersion": 137
 }
