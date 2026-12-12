@@ -1,11 +1,11 @@
 {
-  "id": "update-v1.142",
-  "title": "RR310 Connect 1.142 is out",
-  "body": "What's new: Apache RTR 200 4V. Tap Update to install it.",
+  "id": "update-v1.143",
+  "title": "RR310 Connect 1.143 is out",
+  "body": "What's new: Navigation, Apache RTR 200 4V. Tap Update to install it.",
   "action": "update",
   "appIds": [
     "app.rr310connect"
   ],
   "minVersion": 47,
-  "maxVersion": 141
+  "maxVersion": 142
 }
