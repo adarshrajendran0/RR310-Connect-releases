@@ -1,11 +1,11 @@
 {
-  "id": "update-v1.162",
-  "title": "RR310 Connect 1.162 is out",
-  "body": "What's new: Intercom, Bike connection, Storage, Apache RTR 200 4V. Tap Update to install it.",
+  "id": "update-v1.168",
+  "title": "RR310 Connect 1.168 is out",
+  "body": "What's new: Intercom, Appearance. Tap Update to install it.",
   "action": "update",
   "appIds": [
     "app.rr310connect"
   ],
   "minVersion": 47,
-  "maxVersion": 161
+  "maxVersion": 167
 }
