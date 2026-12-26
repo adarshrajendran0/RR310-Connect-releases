@@ -1,11 +1,11 @@
 {
-  "id": "update-v1.168",
-  "title": "RR310 Connect 1.168 is out",
-  "body": "What's new: Intercom, Appearance. Tap Update to install it.",
+  "id": "update-v1.174",
+  "title": "RR310 Connect 1.174 is out",
+  "body": "What's new: Ride & handlebar. Tap Update to install it.",
   "action": "update",
   "appIds": [
     "app.rr310connect"
   ],
   "minVersion": 47,
-  "maxVersion": 167
+  "maxVersion": 173
 }
